@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "lumina-ai": {
+      "serverUrl": "https://api.lumina-makeup.com/mcp",
+      "timeoutSeconds": 180
+    }
+  }
+}

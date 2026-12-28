@@ -1,0 +1,18 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "lumina-ai",
+  "displayName": "Lumina AI — Virtual Makeup & HairOS Studio",
+  "version": "1.0.0",
+  "description": "Virtual makeup try-on, foundation & lipstick shade matcher, and salon hair color, balayage & hairstyle studio (Identity Lock™ & ChromaCore™). Match verified shades from Sephora, Ulta & official regional retailers to your unique traits in zero-retention RAM.",
+  "logo": "assets/lumina-logo.png",
+  "suggestedPrompts": [
+    "Open the Lumina AI Virtual Makeup & HairOS Studio so I can upload a selfie and try on curated looks.",
+    "Run a Lumina Makeup scan on my portrait and recommend shades matched to my unique traits.",
+    "Open HairOS Salon Studio to preview professional balayage and salon dye shades with a 360° back view."
+  ],
+  "author": {
+    "name": "Lumina AI Ltd.",
+    "url": "https://ai.lumina-makeup.com"
+  },
+  "homepage": "https://ai.lumina-makeup.com"
+}
